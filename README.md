@@ -12,7 +12,6 @@ Economics graduate focused on data analysis, econometrics and data science.
 
 ## Featured projects
 - Economic evaluation of the Novo Mais Educação Program
-- Other data analysis projects
 
 ## Current focus
 Building applied data projects combining economics, statistics and programming.
